@@ -2,6 +2,12 @@ This page covers the instruction set, for developing programs for the console.
 
 The Sitepo-8 only has 16 instructions.
 
+On this page, assume "address", "value", and "line" to be custom values. I had them in angle brackets but it was like making them italicized so yeah.
+
+"address" and "line" are in hex, with a $ placed in front. Hex numbers must always contain three digits: e.g. $010.
+
+"value" are in binary, with a % placed in from. Binary numbers must always contain eight digits.
+
 # nul
 
 does nothing.
