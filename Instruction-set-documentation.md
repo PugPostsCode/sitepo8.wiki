@@ -6,9 +6,9 @@ The Sitepo-8 only has 16 instructions.
 
 does nothing.
 
-# set <address> <value>
+# set address <value
 
-sets the value memory location <address> to <value>.
+sets the value of memory location address to value.
 
 # mov <address1> <address2>
 
