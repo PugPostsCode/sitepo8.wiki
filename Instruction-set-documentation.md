@@ -6,33 +6,33 @@ The Sitepo-8 only has 16 instructions.
 
 does nothing.
 
-# set address <value
+# set address value
 
 sets the value of memory location address to value.
 
-# mov <address1> <address2>
+# mov address1 address2
 
-moves the value of memory location <address1> to <address2>.
+moves the value of memory location address1 to address2.
 
-# cop <address1> <address2>
+# cop address1 address2
 
-copies the value of memory location <address1> to <address2>. like mov, but doesn't reset <address1> to zero.
+copies the value of memory location address1 to address2. like mov, but doesn't reset address1 to zero.
 
-# ain <address>
+# ain address
 
-sets the a register to the value in <address>.
+sets the a register to the value in address.
 
 # ita
 
 sets the a register to the value in the i register.
 
-# bin <address>
+# bin address
 
-sets the b register to the value in <address>.
+sets the b register to the value in address.
 
-# cot <address>
+# cot address
 
-sets <address> to the value in the c register.
+sets address to the value in the c register.
 
 # add
 
@@ -54,14 +54,14 @@ ands the a and b registers into the c register.
 
 nots the a register into the c register.
 
-# jmp <line>
+# jmp line
 
-jumps to <line>, unconditionally.
+jumps to line, unconditionally.
 
-# jiz <line>
+# jiz line
 
-jumps to <line>, if the c register is zero.
+jumps to line, if the c register is zero.
 
-# jnz <line>
+# jnz line
 
-jumps to <line>, if the c register is not zero.
+jumps to line, if the c register is not zero.
