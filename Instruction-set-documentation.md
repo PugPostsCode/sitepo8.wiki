@@ -71,3 +71,11 @@ jumps to line, if the c register is zero.
 # jnz line
 
 jumps to line, if the c register is not zero.
+
+# >address
+
+defines where in memory the following instructions are stored. by default at the beginning of a program is set to $480.
+
+# Ending a program
+
+to end a program, simply jmp to $fff. if the program reaches $fff on its own, it will also end.
